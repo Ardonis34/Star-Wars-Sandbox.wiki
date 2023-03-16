@@ -10,6 +10,8 @@
 * [[Système Nal Hutta]]
 
 ## Planètes
+[[Ruusaan]]
+[[Nar Shaddaa]]
 
 ## PnJ
 * [[Aminata]]: La Passeuse Impériale
