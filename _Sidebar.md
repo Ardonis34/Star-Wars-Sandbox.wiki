@@ -1,7 +1,8 @@
 # [[Intro|Home]]
 
 ## Fil rouge:
-[[L'étincelle de la révolte|révolte]]
+[[L'étincelle de la révolte|révolte]]:
+Création d'une cellule Rebelle.
 * [[Timeline| révolte Timeline]]
 * [[scénario pool| révolte scénario pool]]
 
