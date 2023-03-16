@@ -3,7 +3,7 @@
 ## Fils rouges:
 [[L'étincelle de la révolte|révolte]]
 * [[Timeline]]
-* [[scénario pool]]
+* [[scénario pool| révolte scénario pool]]
 
 ## Systèmes
 * [[Système ruussan]]
