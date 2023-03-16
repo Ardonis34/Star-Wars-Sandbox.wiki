@@ -6,7 +6,7 @@
 * [[scénario pool]]
 
 ## Systèmes
-* [[ruussan]]
+* [[Système ruussan]]
 
 ## Planètes
 
