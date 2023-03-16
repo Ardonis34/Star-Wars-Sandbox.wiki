@@ -1,7 +1,7 @@
 Le Système de Ruusan et son soleil furent renommés Marque de Hoth et le système était désormais composé des mondes suivants : 
 * [Pernicar](https://www.starwars-holonet.com/encyclopedie/planete-pernicar.html) (amas de roches en fusion, 0 lune), 
 * [Charny](https://www.starwars-holonet.com/encyclopedie/planete-charny.html) (habitable, 2 lunes), 
-* [Ruusan](https://www.starwars-holonet.com/encyclopedie/planete-ruusan.html) (habitable, 3 lunes)
+* [[Ruusan]](https://www.starwars-holonet.com/encyclopedie/planete-ruusan.html) (habitable, 3 lunes)
   * [[Ruusan 2]]
 * [Turpimir](https://www.starwars-holonet.com/encyclopedie/planete-turpimir.html) (stérile, 1 lune), 
 * [Diamants de Farfalla](https://www.starwars-holonet.com/encyclopedie/planete-diamants-farfalla.html) (ceinture d'astéroïdes), 
