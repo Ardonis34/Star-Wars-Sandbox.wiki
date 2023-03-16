@@ -17,15 +17,18 @@ Gabarit: X Cellule d'énergies.
 5: 100
 6: Variable suivant le profil.
 
-Consomation pour Gabarit Freighter (4+):
+Consommation pour Gabarit Freighter (4+):
 Cellules utilisées: action
-1/2 pour décoller ou atterrir depuis un point de saut hyperespace;
-1 par Saut Hyperespace
-1 par 6h dans l'hyperespace
-1 par 12h de vol en espace conventionnel
-1 par 1h de manœuvres de combats
-1 par 1h de vol atmosphérique
-1 par 24h de standby
-1 par tranche de 2 passagers en plus de la capacité max du vaisseau par jours **
-1 de plus lorsque le poids max de chargement est atteint (espace conventionnel ou atmosphère)
-** En plus, chaque tranche de 2 passagers au delà de la limite du vaisseau, réduit le total de Stress Mécanique Maximum de 1, car les systèmes de survie sont poussés au delà de leurs capacités nominales.
+>*  1/2 pour décoller ou atterrir depuis un point de saut hyperespace;
+>*  1 par Saut Hyperespace
+>*  1 par 6h dans l'hyperespace
+>*  1 par 12h de vol en espace conventionnel
+>* 1 par 1h de manœuvres de combats
+>* 1 par 1h de vol atmosphérique
+>* 1 par 24h de stand-by
+>* 1 par tranche de 2 passagers en plus de la capacité max du vaisseau par jours **
+>* 1 de plus lorsque le poids max de chargement est atteint (espace conventionnel ou atmosphère)
+>
+> ** En plus, chaque tranche de 2 passagers au delà de la limite du vaisseau, réduit le total de Stress Mécanique Maximum de 1, car les systèmes de survie sont poussés au delà de leurs capacités nominales.
+
+Le prix des cellules d'énergie varie suivant le spatioport entre 15 et 40 crédits, avec une moyenne de 25 Crédits. 
