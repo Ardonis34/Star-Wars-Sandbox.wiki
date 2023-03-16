@@ -11,5 +11,6 @@ La végétation se composait de quelques buissons à faible croissance qui déga
 
 Le matin, le paysage de la planète était peint en couleurs lavande et or par la lumière du soleil levant.
 
+### Métaux:
 * [[Aurodium]]
 * [[Hfredium]]
