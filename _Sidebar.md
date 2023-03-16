@@ -1,6 +1,6 @@
-# [[Intro]]
+# [[Intro|Home]]
 
-## Fils rouges:
+## Fil rouge:
 [[L'étincelle de la révolte|révolte]]
 * [[Timeline| révolte Timeline]]
 * [[scénario pool| révolte scénario pool]]
