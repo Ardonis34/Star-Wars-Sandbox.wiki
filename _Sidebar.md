@@ -10,7 +10,7 @@
 * [[Système Nal Hutta]]
 
 ## Planètes
-* [[Ruusaan]]
+* [[Ruusan]]
 * [[Nar Shaddaa]]
 
 ## PnJ
