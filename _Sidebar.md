@@ -6,7 +6,7 @@
 * [[scénario pool| révolte scénario pool]]
 
 ## Systèmes
-* [[Système ruussan]]
+* [[Système ruusan]]
 
 ## Planètes
 
