@@ -1,1 +1,1 @@
-* Arrivé des réfugiés sur [[Ruusan]].
+* Arrivé des réfugiés sur [[Nar Shadda]].
