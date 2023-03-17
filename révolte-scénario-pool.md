@@ -5,7 +5,8 @@ idées:
 -> Financement rapide:
 > (Mission infiltration) -> voler des informations et des crédits à un réseau de contrebandiers.
 * Embarquement:
-> Vers l'aventure et au delà...  Ruusan
+> Vers l'aventure et au delà...  
+Ruusan: 5h de vol, 5min d'arrêt XD
 * nettoyage de printemps:
 > virer les contrebandiers et récupérer leur astroport et leur grotte comme (début de) base.
 
