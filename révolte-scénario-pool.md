@@ -17,7 +17,7 @@ Ruusan: 5h de vol, 5min d'arrêt XD
 * Ça vole çà? -> réparer les deux chasseurs de combat.
 * Je connais quelqu'un:
 > établir un/des contact(s) fiable(s) pour la revente, l'achat d'informations et de matériel "problématique".
-* La fièvre de l'Auridium:
+* La fièvre de l'Aurodium:
 > trouver des gisements de métaux et trouver des mineurs / droïdes pour les exploiter. (Ressources & Crédits)
 * Explorer les lunes des différentes planètes du systèmes:
 > (elle ne sont pas toutes nommées, et les archive dessus sont presque inexistantes, la guilde des mineurs et quelques aventuriers les ont déjà probablement examinées, mais les données sont restées privées ou perdues, il pourrait y avoir des choses utiles...)
