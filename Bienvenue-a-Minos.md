@@ -202,138 +202,73 @@ Les autres sanctions peuvent être une peine de prison, une amende substantielle
 
 Infraction de classe 4
 
-L'Empire interdit l'exportation ou l'importation de toute forme de stupéfiants sans permis. Malheureusement,
-Malheureusement, cette interdiction peut être interprétée comme s'appliquant à n'importe quel aliment, boisson ou drogue si un douanier a envie de faire un peu de grabuge.
-un peu d'ennuis. Les marchandises dont l'achat est soumis à une taxe spéciale ou à un permis et qui sont transportées sans cette taxe ou ce permis constituent une catégorie de marchandises.
-sans les droits ou le permis requis constituent une infraction de classe 4. Le fait pour un capitaine ou un navire de naviguer sans le permis d'exploitation approprié constitue également une infraction.
-navire sans le permis d'exploitation approprié, et chaque fois qu'un navire de la douane hèle un navire, il lui demande son numéro d'immatriculation,
+L'Empire interdit l'exportation ou l'importation de toute forme de stupéfiants sans permis. Malheureusement, cette interdiction peut être interprétée comme s'appliquant à n'importe quel aliment, boisson ou drogue si un douanier a envie de faire un peu de grabuge.
+Les marchandises dont l'achat est soumis à une taxe spéciale ou à un permis et qui sont transportées sans cette taxe ou ce permis constituent une 
+ infraction de classe 4. 
+Le fait pour un capitaine ou un navire de naviguer sans le permis d'exploitation approprié constitue également une infraction, et chaque fois qu'un navire de la douane hèle un navire, il lui demande son numéro d'immatriculation,
 il demande les numéros d'identification du navire et du capitaine.
 La sanction est généralement une amende de 1 000 à 5 000 crédits, et parfois une courte peine de prison pour le capitaine ou le propriétaire du navire.
 pour le capitaine ou le propriétaire du navire.
+
 Infraction de classe cinq
-Il s'agit d'une série d'ordonnances locales qui limitent l'importation et l'exportation de marchandises. Une règle impériale générale veut qu'un vaisseau soit entièrement approvisionné lorsqu'il quitte un port stellaire, et qu'il dispose d'un nombre suffisant de
-d'évacuation pour tous ses passagers et son équipage.
+
+Il s'agit d'une série d'ordonnances locales qui limitent l'importation et l'exportation de marchandises. Une règle impériale générale veut qu'un vaisseau soit entièrement approvisionné lorsqu'il quitte un port stellaire, et qu'il dispose d'un nombre suffisant de d'évacuation pour tous ses passagers et son équipage.
 Une infraction de classe 5 est généralement sanctionnée par une petite amende, de 500 à 1 000 crédits seulement.
 Les fonctionnaires impériaux de l'amas de Minos se laissent volontiers corrompre pour ignorer les infractions de classe cinq, à condition que la personne soit raisonnablement polie à ce sujet.
 
 Note : L'emprisonnement à long terme est presque certain s'il y a des preuves que les personnages-joueurs travaillent avec la Rébellion ou que les marchandises transportées sont destinées à la Rébellion.
 travaillent avec la Rébellion ou que les marchandises transportées sont destinées à la Rébellion.
 
-OBTENTION DES LICENCES
-Chaque navire a besoin d'une licence d'exploitation pour faire du commerce
-de commerce hyperspatial dans l'amas de Minos. Ces licences coûtent
-1 000 crédits, mais heureusement, il suffit d'un peu de paperasserie
-et une brève inspection du vaisseau. Si un vaisseau
+### OBTENTION DES LICENCES
+Chaque navire a besoin d'une licence d'exploitation pour faire du commerce hyperspatial dans l'amas de Minos. Ces licences coûtent
+1 000 crédits, mais heureusement, il suffit d'un peu de paperasserie et une brève inspection du vaisseau. Si un vaisseau
 est pris sans licence, la sanction peut être sévère.
-sévère.
-Chaque navire doit également avoir un capitaine qui possède une licence et une accréditation complètes.
-accrédité ; si le navire est surpris en vol sans ce capitaine
-sans capitaine titulaire d'une licence, la sanction peut être
-tout aussi sévère. Selon la loi, l'obtention d'une licence de capitaine
-Le statut de citoyen de l'Union exige des tests et 10 ans de temps documenté dans l'espace, ainsi qu'une taxe de 300 crédits.
-l'espace et une taxe de 300 crédits, mais en réalité, quelques pots-de-vin bien placés (s'élevant à environ 500 crédits) peuvent
-obtenir le permis à presque n'importe qui.
-L'obtention d'une licence ou d'un permis de transport de marchandises
-restrictions peut s'avérer très difficile, à moins d'avoir les bonnes
-relations. Ils ne peuvent être demandés qu'à la
-capitale du cluster, dans le système Travnin. Tout d'abord, il faut
-Il faut d'abord connaître le bon ministère, puis les bonnes questions à poser.
-les bonnes questions à poser, et puis il y a une
-et enfin, il y a une taxe spéciale.
-Malheureusement, la bureaucratie de Travnin est
-atrocement lente. Par principe, tout fonctionnaire impérial
-fonctionnaire impérial rejettera presque n'importe quelle demande, à moins qu'il ne soit
-qu'il ne soit soumis à des pressions ou à des pots-de-vin.
-pots-de-vin. Seules les corporations sont en mesure d'obtenir quoi que ce soit
-et c'est uniquement parce qu'elles disposent de services impériaux
-des départements impériaux spéciaux par l'intermédiaire desquels elles travaillent. A
-joueur peut faire un test de Négociation difficile ( ) pour que sa demande soit traitée.
-pour que sa demande soit traitée, l'échec indiquant qu'il perd une semaine à essayer d'obtenir quelque chose.
-semaine perdue à essayer d'obtenir quelque chose.
-LES DOUANIERS
-Les inspecteurs des douanes impériales que l'on trouve dans de nombreux
-de l'amas de Minos ont pour mission de faire
-d'appliquer toutes les lois impériales en matière d'importation et d'exportation. Cependant, les fonctionnaires impériaux n'acceptent que rarement des pots-de-vin pour des questions de sécurité.
-les fonctionnaires impériaux acceptent rarement des pots-de-vin
-sur les questions relatives à la loi impériale, ils n'hésitent pas à négliger
-une ou deux lois locales pour un bon prix.
-Les personnages-joueurs doivent cependant être très prudents
-de donner des pots-de-vin. Laissez-les découvrir par eux-mêmes
-pourquoi cela fonctionne parfois et pourquoi ils se font
-se font arrêter à d'autres moments (une conversation dans le bar d'un
+Chaque navire doit également avoir un capitaine qui possède une licence et une accréditation complètes; si le navire est surpris en vol sans ce capitaine
+titulaire d'une licence, la sanction peut être tout aussi sévère. Selon la loi, l'obtention d'une licence de capitaine nécessite le statut de citoyen de l'Union, exige des tests et 10 ans de temps documenté dans l'espace, ainsi qu'une taxe de 300 crédits, mais en réalité, quelques pots-de-vin bien placés (s'élevant à environ 500 crédits) peuvent obtenir le permis à presque n'importe qui.
+L'obtention d'une licence ou d'un permis de transport de marchandises restreintes peut s'avérer très difficile, à moins d'avoir les bonnes
+relations. Ils ne peuvent être demandés qu'à la capitale du cluster, dans le système Travnin. Tout d'abord, il faut connaître le bon ministère, puis les bonnes questions à poser, et enfin, il y a une taxe spéciale.
+Malheureusement, la bureaucratie de Travnin est atrocement lente. Par principe, tout fonctionnaire impérial fonctionnaire impérial rejettera presque n'importe quelle demande, à moins qu'il ne soit soumis à des pressions ou à des pots-de-vin.
+Seules les corporations sont en mesure d'obtenir quoi que ce soit et c'est uniquement parce qu'elles disposent des départements impériaux spéciaux par l'intermédiaire desquels elles travaillent. Au joueur peut faire un test de Négociation difficile pour que sa demande soit traitée, l'échec indiquant qu'il perd une semaine à essayer d'obtenir quelque chose.
+
+### LES DOUANIERS
+Les inspecteurs des douanes impériales que l'on trouve dans de nombreux de l'amas de Minos ont pour mission de faire d'appliquer toutes les lois impériales en matière d'importation et d'exportation. Cependant, les fonctionnaires impériaux n'acceptent que très rarement des pots-de-vin pour des questions de sécurité, les fonctionnaires impériaux acceptent rarement des pots-de-vin sur les questions relatives à la loi impériale, mais ils n'hésitent pas à négliger une ou deux lois locales pour un bon prix.
+Les personnages-joueurs doivent cependant être très prudents de donner des pots-de-vin. Laissez-les découvrir par eux-mêmes
+pourquoi cela fonctionne parfois et pourquoi ils se font se font arrêter à d'autres moments (une conversation dans le bar d'un
 peut être d'une grande aide pour apprendre les ficelles du métier).
-La sanction pour corruption peut être sévère, mais dans l'amas de Minos
-les tentatives de corruption sont si fréquentes qu'elles sont souvent ignorées (ou acceptées, bien sûr).
-souvent ignorées (ou acceptées, bien sûr).
-Presque tous les fonctionnaires impériaux de l'amas
-sont originaires de Travnin. Bien que les habitants de
-Travnin sont connus pour leur autoritarisme et leur
-inefficaces, les fonctionnaires de ce système sont facilement dix
-dix fois pires. La paperasserie est leur meilleure protection
-contre leur propre incompétence, et s'ils sont mis en difficulté par les
-par les personnages-joueurs, ils les forceront à passer en revue
-les forceront à se frayer un chemin à travers une année de formulaires et de demandes.
-demandes.
-Les officiers subalternes à bord des frégates
-des douanes acceptent parfois des pots-de-vin, mais seulement pour des
-mais seulement pour des infractions relativement mineures, de classe quatre ou cinq. Ils
-Ils peuvent facilement arrêter un joueur qui tente de les corrompre pour quelque chose de plus sérieux (à moins qu'il ne s'agisse de
-de les corrompre pour quelque chose de plus grave (à moins que les
-les personnages-joueurs puissent rapidement s'en sortir par la parole).
+La sanction pour corruption peut être sévère, mais dans l'amas de Minos les tentatives de corruption sont si fréquentes qu'elles sont souvent ignorées (ou acceptées, bien sûr).
+
+Presque tous les fonctionnaires impériaux de l'amas sont originaires de Travnin. Bien que les habitants de Travnin sont connus pour leur autoritarisme et leur inefficacité, les fonctionnaires de ce système sont facilement dix fois pires. La paperasserie est leur meilleure protection
+contre leur propre incompétence, et s'ils sont mis en difficulté par les par les personnages-joueurs, ils les forceront à se frayer un chemin à travers une année de formulaires et de demandes.
+
+Les officiers subalternes à bord des frégates des douanes acceptent parfois des pots-de-vin, mais seulement pour des infractions relativement mineures, de classe quatre ou cinq. Ils peuvent facilement arrêter un joueur qui tente de les corrompre pour quelque chose de plus sérieux (à moins qu'il ne s'agisse de de les corrompre pour quelque chose de plus grave (à moins que les personnages-joueurs puissent rapidement s'en sortir par la parole).
 Dans l'Amas de Minos, le plus important est de ne pas se faire prendre.
-de ne pas se faire prendre. La plupart des vagabonds enfreignent, ou du moins contournent, une loi impériale à chaque passage.
-ou du moins contournent une loi impériale à chaque course, et c'est devenu une pratique
-pratique acceptée, même pour les commerçants les plus
-les plus réputés. Les fonctionnaires impériaux s'en rendent compte, mais s'ils vous attrapent
-et qu'ils ne vous aiment pas beaucoup, ils peuvent vous obliger à payer une
-à payer une amende.
-La plupart des fonctionnaires, cependant, évitent d'avoir à
-de ramener les gens au QG du secteur de Travnin pour des
-pour des infractions mineures ; les formalités administratives sont trop lourdes. Il est beaucoup plus facile d'infliger des amendes à des
-Il est beaucoup plus facile d'infliger des amendes à ceux qui enfreignent les
-les lois sur la contrebande (ce qui permet de financer
-département ou le "fonds de retraite personnel" du fonctionnaire), plutôt que de
-retraite personnelle"), plutôt que de juger et d'emprisonner les
-et de les emprisonner. Cependant, les classes deux ou
-les infractions de classe 1 ont presque toujours pour conséquence que le
-à Travnin pour y être jugé et à la saisie de son navire.
-confisqué.
-Faire la nique aux autorités impériales locales est une tradition très ancienne et honorée.
-tradition très ancienne et honorée, et savoir comment
-savoir s'y prendre correctement peut s'avérer très utile pour un vagabond. Si les
-les personnages-joueurs peuvent tutoyer chaque inspecteur impérial
-chaque inspecteur impérial dans chaque système de l'Amas,
-ils ont un énorme avantage.
-Cependant, il faut savoir que certains
-officiers et fonctionnaires sont très sérieux dans leur travail
-et ne se laissent pas corrompre. Ils font les choses dans les règles,
-et toutes les infractions sont prises au sérieux. Les personnages
-devront apprendre quels officiers peuvent être corrompus ou
-ou de l'argent, et ceux qui ne le sont pas.
+La plupart des voyageurs enfreignent, ou du moins contournent, une loi impériale à chaque passage, et c'est devenu une pratique pratique acceptée, même pour les commerçants les plus les plus réputés. Les fonctionnaires impériaux s'en rendent compte, mais s'ils vous attrapent et qu'ils ne vous aiment pas beaucoup, ils peuvent vous obliger à payer une amende.
+La plupart des fonctionnaires, cependant, évitent d'avoir à de ramener les gens au QG du secteur de Travnin pour des pour des infractions mineures ; les formalités administratives sont trop lourdes. Il est beaucoup plus facile d'infliger des amendes à des à ceux qui enfreignent les
+les lois sur la contrebande (ce qui permet de financer le département ou le "fonds de retraite personnel" du fonctionnaire), plutôt que de juger et de les emprisonner. Cependant, les infractions de classe 1 ou 2 ont presque toujours pour conséquence que le capitaine soit amené à Travnin pour y être jugé et à la saisie de son navire.
+
+Faire la nique aux autorités impériales locales est une tradition très ancienne et honorée, et savoir comment
+savoir s'y prendre correctement peut s'avérer très utile pour un vagabond. Si les personnages-joueurs peuvent tutoyer chaque inspecteur impérial
+dans chaque système de l'Amas, ils ont un énorme avantage.
+Cependant, il faut savoir que certains officiers et fonctionnaires sont très sérieux dans leur travail et ne se laissent pas corrompre. Ils font les choses dans les règles, et toutes les infractions sont prises au sérieux. Les personnages devront apprendre quels officiers peuvent être corrompus, et ceux qui ne le peuvent pas.
 
 
+## PRÉSENCE IMPÉRIALE
+La présence impériale dans l'amas de Minos est assez légère et n'est pas susceptible d'augmenter dans un avenir proche.
+Il n'y a pas assez de vaisseaux impériaux pour empêcher, ou même ralentir, la contrebande et la piraterie qui ont lieu
+depuis si longtemps. L'Empire a d'autres chats à fouetter que ce bras dormant de la galaxie, et refuse de gaspiller ses ressources.
 
-PRÉSENCE IMPÉRIALE
-La présence impériale dans l'amas de Minos est assez
-légère et n'est pas susceptible d'augmenter dans un avenir proche.
-Il n'y a pas assez de vaisseaux impériaux pour empêcher, ou même ralentir, la contrebande et la piraterie.
-ou même ralentir la contrebande et la piraterie qui ont lieu
-depuis si longtemps. L'Empire a d'autres chats à fouetter que ce bras dormant de la
-que ce bras dormant de la galaxie, et refuse de gaspiller ses ressources.
-et refuse d'y consacrer une grande partie de ses ressources.
-LA BASE NAVALE PRINCIPALE DE TRAVNIN
+### LA BASE NAVALE PRINCIPALE DE TRAVNIN
+
 La marine impériale entretient une petite base satellite en orbite autour de Travnin.
-en orbite autour de Travnin. Elle soutient une flotte de trois
-et de deux corvettes douanières. Le plus grand
+Elle soutient une flotte de trois et de deux corvettes douanières. Le plus grand
 est une ancienne relique de la Guerre des Clones : un Destroyer Stellaire de classe Victoire, le Chariot, armé de 68 missiles de concussion en état de marche et de pas grand-chose d'autre.
-68 missiles à concussion en état de marche et pas grand-chose d'autre.
 (Actuellement, le Chariot est en cours de réparation et il est
 et sera probablement incapable de voyager en hyperespace pendant quelques mois.
 mois, mais cette information est hautement confidentielle).
 Il y a également un porte-avions équipé de 24 chasseurs TIE
 au complet. Le dernier vaisseau de ligne est une classe Acclamator utilisée
 de transport capable de transporter plus de 15 000 soldats.
-soldats.
+
 LE CHARIOT
 Datant des derniers jours de la Guerre des Clones, le
 Chariot est un Star Destroyer de classe Victory. Il a connu
