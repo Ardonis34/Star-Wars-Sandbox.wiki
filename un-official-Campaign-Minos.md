@@ -1,12 +1,7 @@
-e climat de l'amas de Minos est parfait pour planter
+Le climat de l'amas de Minos est parfait pour planter
 les graines de la rébellion contre l'Empire.
-l'Empire. L'Alliance Rebelle a observé avec intérêt
-depuis un certain temps, et a décidé qu'il était temps d'entrer en contact avec les
-le moment de tendre la main à certains éléments de la population de l'amas
-de l'amas afin de les aider dans leur lutte pour libérer la galaxie
-des griffes de l'Empire.
-L'Alliance ne peut cependant pas agir seule.
-l'aide de certains habitants de Minos - commerçants légitimes
+L'Alliance Rebelle a observé avec intérêt depuis un certain temps, et a décidé qu'il était temps d'entrer en contact avec les le moment de tendre la main à certains éléments de la population de l'amas de l'amas afin de les aider dans leur lutte pour libérer la galaxie des griffes de l'Empire.
+L'Alliance ne peut cependant pas agir seule l'aide de certains habitants de Minos - commerçants légitimes
 des commerçants légitimes, des citoyens ordinaires, peut-être même
 la pègre. Les agents de la Rébellion sont en place depuis
 en place depuis un certain temps, cherchant l'occasion parfaite
