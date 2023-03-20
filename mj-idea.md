@@ -80,12 +80,15 @@ Faire la liste des systèmes de la base :
      * radar
      * Tour communication
 
- Trouver les maps pour:
+Faire fiche PNJ pirate/contrebandier.
+Trouver les maps pour:
     - la grotte des contrebandiers. (ancienne station minière astéroide)
+
 illustrations:
     - Nar Shaddaa
     - Sadi
-faire fiche PNJ pirate/contrebandier.
+
+
 
 https://www.patreon.com/miskasmaps
 
