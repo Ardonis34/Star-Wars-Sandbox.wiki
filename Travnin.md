@@ -1,4 +1,4 @@
-TRAVNIN
+# TRAVNIN
 sa lune désolée et balayée par les vents tourne autour d'une géante gazeuse
 qui est la seule planète de son système d'étoiles doubles.
 Le terrain est extrêmement accidenté et presque dépourvu de vie.
@@ -16,7 +16,9 @@ Empire a commencé à réduire sa présence dans l'Amas.
 De plus en plus de gens ont perdu leur emploi, et aujourd'hui, près d'un tiers de la population n'a plus de travail.
 près d'un tiers de la population n'a plus d'emploi.
 n'a plus d'emploi.
-LES NATIFS
+
+## LES NATIFS
+
 Les humains qui habitent cette planète ne sont là que grâce à la base impériale.
 de la base impériale, et ont été amenés il y a longtemps
 pour gérer les affaires galactiques de l'Amas.
@@ -36,7 +38,9 @@ Bien qu'ils soient conscients de l'ampleur du mal qu'ils font
 pour l'Empire, et de la corruption et de la décadence qui l'accompagnent.
 qui l'accompagnent, ils craignent trop pour leur propre vie et leur
 leur vie et leurs moyens de subsistance pour faire quoi que ce soit.
-L'ARENA
+
+## L'ARENA
+
 Il y a une dizaine d'années, l'Empire a construit une arène de course de swoop
 pour divertir la population, dans le cadre d'un programme visant à
 pour remonter le moral des travailleurs impériaux. Cependant,
@@ -50,7 +54,9 @@ planète. Si vous voulez acheter ou vendre quelque chose
 ou vendre quoi que ce soit d'illégal, ou obtenir quoi que ce soit de louche, il faut se rendre à l'"arène" et tenter sa chance dans la
 l'arène" et tenter sa chance dans son labyrinthe sombre et dangereux.
 sombre et dangereux.
-LE GRAND DESSEIN
+
+## LE GRAND DESSEIN
+
 Le bar des spacers est situé à proximité du port spatial.
 du port spatial. Baptisé "The Grand Design", il est
 célèbre pour son décor original. L'ensemble du bar,
@@ -64,7 +70,8 @@ d'un parc d'attractions. Personne d'autre que les spationautes n'est
 sont les bienvenus, et c'est un endroit idéal pour échanger et
 d'échanger et d'obtenir des informations.
 
-IDÉE D'HISTOIRE
+## IDÉE D'HISTOIRE
+
 Cinq cargos légers se trouvent au port spatial,
 et leurs équipages se rencontrent au Grand Design.
 Là, ils se lancent dans des concours de vantardise et d'insultes.
@@ -82,5 +89,3 @@ qu'ils transportent tous la même cargaison.
 l'expérience des commerçants leur dit que celui qui arrivera le premier à Mestra obtiendra le meilleur prix.
 obtiendra le meilleur prix. Il s'agit d'une course à l'arrivée
 l'arrivée, le gagnant emporte tout.
-
-Traduit avec www.DeepL.com/Translator (version gratuite)
