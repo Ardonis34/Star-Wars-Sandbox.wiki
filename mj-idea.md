@@ -63,8 +63,8 @@ forces de la corporation qui assure la loi dans le système.
 
 - les pirates ont des otages qu'ils comptent vendre, mais n'ont pas prévu l'organisation nécessaire, 
 les gens n'ont rien pour se laver, manger, dormir, et cela fait 1 semaine qu'ils sont retenus prisonniers, 
-la caverne empeste. Les gens sont ravis que vous les libériez, il avait payer les contrebandiers pour échapper 
-à l'Empire, ou a des débiteurs violent et ont fini enfermés ici.
+la base empeste, les systèmes de survie fatigués donnent tout et semblent sur le point de lâcher à tout moment.
+ Les gens sont ravis que vous les libériez, il avait payer les contrebandiers pour échapper à l'Empire, ou a des débiteurs violent et ont fini enfermés ici.
  
 
  TODO: 
