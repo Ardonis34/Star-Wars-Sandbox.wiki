@@ -1,22 +1,14 @@
-Le climat de l'amas de Minos est parfait pour planter
-les graines de la rébellion contre l'Empire.
+Le climat de l'amas de Minos est parfait pour planter les graines de la rébellion contre l'Empire.
 L'Alliance Rebelle a observé avec intérêt depuis un certain temps, et a décidé qu'il était temps d'entrer en contact avec les le moment de tendre la main à certains éléments de la population de l'amas de l'amas afin de les aider dans leur lutte pour libérer la galaxie des griffes de l'Empire.
-L'Alliance ne peut cependant pas agir seule l'aide de certains habitants de Minos - commerçants légitimes
-des commerçants légitimes, des citoyens ordinaires, peut-être même
-la pègre. Les agents de la Rébellion sont en place depuis
-en place depuis un certain temps, cherchant l'occasion parfaite
-d'intégrer l'amas à l'Alliance de façon significative.
-l'Alliance.
+L'Alliance ne peut cependant pas agir seule l'aide de certains habitants de Minos - commerçants légitimes des commerçants légitimes, des citoyens ordinaires, peut-être même la pègre. Les agents de la Rébellion sont en place depuis un certain temps, cherchant l'occasion parfaite d'intégrer l'amas à l'Alliance de façon significative.
 Le moment est venu, et de nombreux habitants de l'amas de Minos vont devoir décider de leur position.
 Minos devront décider de leur position.
 Soutiendront-ils la tyrannie de l'Empire ou s'efforceront-ils de le bannir de la galaxie ?
-bannir de la galaxie ?
 
 
-MENER LA CAMPAGNE MINOS
-l existe de nombreuses façons de mener la campagne Minos
-peut être menée de différentes manières. Vous pouvez simplement utiliser les règles commerciales
-secteur que vous avez inventé, ou bien utiliser les
+## MENER LA CAMPAGNE MINOS
+
+il existe de nombreuses façons de mener la campagne Minos peut être menée de différentes manières. Vous pouvez simplement utiliser les règles commerciales secteur que vous avez inventé, ou bien utiliser les
 vous pouvez utiliser les idées d'aventures données avec chaque planète.
 planète. Cependant, le jeu a été conçu pour être une campagne intégrée et épisodique,
 campagne intégrée et épisodique avec une tension croissante et un
@@ -64,7 +56,9 @@ joueurs comprendront ce que vous faites et feront jouer leurs personnages.
 personnages joueront le jeu. Vous voulez que leurs personnages soient
 argent, mais qu'ils ne soient pas totalement dépourvus d'âme.
 Manipulez les événements pour qu'il en soit ainsi.
-UTILISER LA PERSPECTIVE
+
+## UTILISER LA PERSPECTIVE
+
 L'ampleur et les proportions galactiques que l'on trouve normalement dans une campagne de la Guerre des étoiles ont été réduites pour les besoins de la campagne.
 dans une campagne Star Wars ont été réduites pour les besoins de ce
 pour les besoins de ce supplément. Dans la campagne Minos
@@ -96,7 +90,9 @@ héros ; faites en sorte que les changements en eux fassent partie du
 du jeu de rôle. À la fin de la campagne, la Rébellion
 devrait devenir beaucoup plus importante que la vie des
 la vie des PJ.
-ÉVÉNEMENTS DANS L'ESPACE
+
+## ÉVÉNEMENTS DANS L'ESPACE
+
 De nombreux événements peuvent survenir au cours d'un voyage dans l'espace.
 et vous devez vous assurer que les PJ sont confrontés à une crise ou à une occasion
 à une crise ou à une opportunité occasionnelle au cours de leur voyage
@@ -172,14 +168,14 @@ pas à l'aise. Il s'agit de votre campagne, alors faites tout ce qui est nécess
 nécessaire pour la rendre passionnante et satisfaisante pour vous et vos joueurs.
 
 
-PREMIER PLAN DE L'AVENTURE : POUR COMMENCER
-DÉMARRAGE
+# PREMIER PLAN DE L'AVENTURE : POUR COMMENCER
+# DÉMARRAGE
 a première aventure de la campagne est très
 très importante, car elle rassemble les PJ et les initie au thème de la campagne.
 les initie au thème de la campagne. Assurez-vous de bien lire la description du système Travnin.
 lisez bien la description du système Travnin avant de vous lancer dans cette aventure.
 avant d'entreprendre cette aventure.
-CONTEXTE
+## CONTEXTE
 Les PJ commencent tous sur Travnin et leur vaisseau est amarré au port stellaire.
 au port stellaire. À partir du moment où l'aventure
 l'aventure, le navire commence à accumuler des frais d'amarrage.
@@ -188,8 +184,8 @@ leur carrière dans le commerce stellaire en leur faisant faire
 en leur demandant d'effectuer un seul voyage commercial vers Gesaril. Ce premier voyage
 ne sera pas effectué sur la base d'une spéculation, ce qui peut s'avérer
 compliqué, mais il s'agira d'une cargaison commandée.
-ÉPISODE UN :
-LA BUREAUCRATIE
+## ÉPISODE UN :
+## LA BUREAUCRATIE
 Avant que les PJ ne puissent faire quoi que ce soit d'autre, ils doivent
 que leur vaisseau soit prêt pour l'espace. S'ils n'ont pas déjà
 s'ils ne les ont pas déjà
@@ -214,8 +210,8 @@ réparations - leur introduction aux travailleurs paresseux des chantiers navals
 Travnin.
 
 
-DEUXIÈME ÉPISODE :
-LE GRAND DESSEIN
+## DEUXIÈME ÉPISODE :
+## LE GRAND DESSEIN
 
 Les PJ doivent maintenant obtenir leur première cargaison. Un vieux,
 aveugle qui traîne sur le port leur dit que leur meilleure
@@ -246,8 +242,9 @@ car il a perdu ses trois dernières cargaisons à cause des pirates. Une fois qu
 l'accord, ils sont avertis de ne pas ouvrir les caisses.
 Tecknel dit : "Si vous le faites, j'enverrai l'homme de glace à vos trousses.
 compris ?"
-TROISIÈME ÉPISODE :
-3, 2, 1, LANCEMENT
+
+## TROISIÈME ÉPISODE :  3, 2, 1, LANCEMENT
+
 Les PJ doivent faire tous les préparatifs nécessaires pour quitter la planète.
 planète, comme le chargement de la cargaison, les inspections, le paiement des
 les droits de port, obtenir les autorisations finales, procéder au décollage
@@ -283,8 +280,7 @@ moment pour les PJ de faire plus ample connaissance,
 et de s'amuser à jouer des rôles.
 
 
-ÉPISODE QUATRE :
-LES PIRATES
+## ÉPISODE QUATRE : LES PIRATES
 
 Les PC doivent maintenant trouver un moyen de survivre à la rencontre
 avec les pirates en gardant le navire et l'équipage intacts, et en
@@ -330,9 +326,9 @@ mais elle sait que la Rébellion s'est emparée de la cargaison.
 Cela pourrait ouvrir une nouvelle boîte de Pandore, mais c'est à vous de décider de ce que vous allez faire.
 devrez décider de ce qu'il faut faire ensuite....
 
-ÉBAUCHE D'AVENTURE-DEUX : LE CIRQUE VOLANT DE CAIRN
+# ÉBAUCHE D'AVENTURE-DEUX : LE CIRQUE VOLANT DE CAIRN
 
-CONTEXTE
+## CONTEXTE
 Pendant que le navire est sur Adarlon, les PJ se voient proposer un
 contrat de trois mois pour
 transporter un petit
@@ -399,8 +395,7 @@ sera
 difficile d'utiliser
 les autres
 d'aventures restantes).
-ÉPISODE UN :
-MADHOUSE
+## ÉPISODE UN : MADHOUSE
 Cet épisode doit être aussi sauvage et fou que possible.
 que vous pouvez le rendre. Le cirque est assez grand et le navire ne l'est pas.
 Le bateau ne l'est pas, le voyage sera donc très fréquenté et les
@@ -424,8 +419,9 @@ et un maître de piste surmené qui aime s'arracher les cheveux.
 s'arracher les cheveux - tous entassés à bord du même petit
 petit vaisseau. (Le véritable chef de cette équipe de rebelles est en fait
 Terno, le directeur du groupe Kitonak).
-DEUXIÈME ÉPISODE :
-LE GRAND MOOT
+
+## DEUXIÈME ÉPISODE : LE GRAND MOOT
+
 Le navire atterrit au sud de Tradetown, sur Yelsain,
 où le Grand Moot commencera dans quelques jours. Ici, le cirque
 le cirque doit monter le chapiteau et se préparer à une
@@ -454,9 +450,10 @@ Adarlon. Les PC devraient certainement s'inquiéter, mais
 à moins d'une erreur, tout se passera bien
 
 
-SCHÉMA DE L'AVENTURE TROIS : LE LIEN AVEC L'ELIADE
-LE LIEN AVEC L'ELIADE
-CONTEXTE
+# SCHÉMA DE L'AVENTURE TROIS : LE LIEN AVEC L'ELIADE
+
+## CONTEXTE
+
 Les Impériaux sont engagés dans une chasse massive à travers l'Amas
 l'Amas à la recherche de quelqu'un de très spécial, quelqu'un de si
 si important qu'ils ont fait venir des renforts
@@ -478,9 +475,9 @@ de cette cargaison seront ignorées, et si les PJs insistent trop, on leur
 si les PJ insistent trop, on leur dira en termes clairs que ce n'est
 que cela ne les concerne pas. Il devrait être évident que ce
 Rebelle est très tendu et effrayé.
-PREMIER ÉPISODE :
-LA COLLECTE DU
-PASSAGER
+
+## PREMIER ÉPISODE : LA COLLECTE DU PASSAGER
+
 Les PJ sont invités à piloter une voiture aérienne jusqu'à un château isolé
 dans la chaîne de montagnes de Natalar pour récupérer la cargaison.
 En chemin, ils découvrent qu'ils sont suivis.
@@ -537,8 +534,9 @@ Babel Torsch, qui pourrait tenter d'empêcher le vaisseau des PC de quitter le s
 de quitter le système. Cependant, il ne fera pas
 attaquer le vaisseau de peur de blesser le passager.
 le passager.
-DEUXIÈME ÉPISODE :
-LE VOYAGE
+
+## DEUXIÈME ÉPISODE : LE VOYAGE
+
 Dans un premier temps, le mystérieux passager se cache
 dans une cabine, assistée par deux droïdes qui l'attendaient
 qui l'attendaient au port spatial.
@@ -570,8 +568,8 @@ et s'arrêteront brièvement ailleurs en guise de ruse. Si ce n'est pas le cas, 
 Leia peut poliment suggérer qu'ils le fassent.
 qu'ils le fassent.
 
-EPISODE TROIS :
-GAGNER DES ALLIÉS
+## EPISODE TROIS : GAGNER DES ALLIÉS
+
 Les PJ atteignent enfin Eliad, où la princesse,
 princesse, avec l'aide des PJ, tente de convaincre les
 nobles d'utiliser leur richesse et leur influence pour aider la rébellion.
@@ -602,8 +600,8 @@ traître parmi les nobles, qui trahirait la princesse aux
 princesse aux stormtroopers. Les soldats vont alors "écraser" l'une des fêtes.
 "Les stormtroopers s'incrusteront alors dans l'une des fêtes.
 
-QUATRIÈME ÉPISODE :
-LA GRANDE ATTAQUE
+## QUATRIÈME ÉPISODE : LA GRANDE ATTAQUE
+
 Les PJ doivent mener un groupe de nobles à l'assaut du vaisseau impérial en orbite autour d'Eliad.
 le vaisseau impérial en orbite autour d'Eliad. Bien que les nobles
 bien entraînés au maniement des armes, ils sont inexpérimentés
@@ -620,9 +618,10 @@ stormtroopers doivent être éliminés et le navire
 le vaisseau.
 
 
-SCHÉMA DE L'AVENTURE QUATRE : LA
-LA RÉVOLTE DE MINOS GROUPE
-CONTEXTE
+# SCHÉMA DE L'AVENTURE QUATRE : LA RÉVOLTE DE MINOS
+
+## CONTEXTE
+
 La Rébellion apprend enfin ce qui est arrivé à Drun
 Cairnwick, découvrant qu'il est emprisonné sur un astéroïde
 sur un astéroïde prison dans le système de Gesaril. Ils demandent aux PJ de
@@ -633,8 +632,9 @@ se sont liés d'amitié au cours des aventures précédentes (et peut-être auss
 pirate de Tor) et se lancent à l'assaut de l'astéroïde-prison.
 l'astéroïde prison. Vous devrez peut-être manipuler les choses pour qu'ils
 qu'ils pensent à demander de l'aide aux autres cargos.
-ÉPISODE UN :
-LE GRAND SAUVETAGE
+
+## ÉPISODE UN : LE GRAND SAUVETAGE
+
 Le sauvetage de Drun Cairnwick est l'objectif de ce scénario.
 scénario. Les PJ doivent tenter de faire sortir le chef des Rebelles
 de l'astéroïde prison. Les PJ devront
@@ -651,8 +651,9 @@ dans tout l'Amas. Si les PJ réussissent, les
 500 prisonniers politiques détenus dans la prison feront un excellent
 un excellent noyau pour un gouvernement rebelle de l'Amas, et la prison elle-même
 la prison elle-même ferait une bonne base.
-DEUXIÈME ÉPISODE :
-RÉVEILLER LA POPULACE
+
+## DEUXIÈME ÉPISODE : RÉVEILLER LA POPULACE
+
 Les PJ, ainsi que Drun (et peut-être la princesse
 Leia, si les PJ se sont abstenus d'enfermer le chef rebelle à la langue acide dans un casier de maintenance), se rendent sur toutes les planètes de l'amas de Minos.
 de chaque planète de l'amas de Minos et tentent d'attirer les
@@ -680,9 +681,10 @@ La marine impériale locale commence enfin à se mobiliser.
 l'ampleur de leurs aventures se sont lentement accrues.
 
 
-CINQUIÈME SCHÉMA D'AVENTURE :
-OPÉRATION CHAOS
-CONTEXTE
+# CINQUIÈME SCHÉMA D'AVENTURE : OPÉRATION CHAOS
+
+## CONTEXTE
+
 Il s'agit du point culminant de la campagne.
 plusieurs sessions de jeu. Avec tous les
 vaisseaux de l'Amas qu'ils peuvent rassembler, les
@@ -716,8 +718,9 @@ avant leur arrivée, ils doivent donc faire leur travail rapidement.
 rapidement. Ils doivent infiltrer un bastion impérial
 et la mettre à genoux par leurs propres moyens, ce qui n'est pas une mince affaire,
 même pour des héros certifiés.
-PREMIER ÉPISODE :
-TOUCHDOWN
+
+## PREMIER ÉPISODE : TOUCHDOWN
+
 Les PC doivent
 maintenant simplement
 se rendre à
@@ -748,9 +751,9 @@ ville. Travnin est désormais sur le pied de guerre. Les premières
 heures sur la planète seront très délicates, le temps de s'adapter à cette nouvelle situation.
 s'adapter à cette nouvelle situation - les papiers d'identité sont indispensables.
 d'identité sont indispensables.
-DEUXIÈME ÉPISODE :
-LA PLUME EST PLUS PUISSANTE
-QUE L'ÉPÉE
+
+## DEUXIÈME ÉPISODE : LA PLUME EST PLUS PUISSANTE QUE L'ÉPÉE
+
 Une fois parvenus à Travnin, les PJ doivent
 créer une perturbation pour distraire les défenseurs
 impériaux. Ils doivent être des saboteurs et des guérilleros, frappant la machine de guerre impériale chaque fois qu'ils en ont l'occasion.
@@ -775,8 +778,9 @@ Résistance à l'œuvre, alors qu'ils ne sont que quelques-uns sur la planète.
 quelques uns d'entre eux sur la planète.
 En cas d'échec, l'impérial engagera l'homme de glace pour
 pour traquer les "terroristes" et les éliminer.
-TROISIÈME ÉPISODE :
-BATAILLE FINALE
+
+## TROISIÈME ÉPISODE : BATAILLE FINALE
+
 Sur la planète, les PJ reçoivent des informations de Neena à bord du Chariot.
 Neena à bord du Chariot, le Destroyer Stellaire de classe Victory
 Victory en orbite autour de la planète. Son moteur subluminique
@@ -821,7 +825,8 @@ campagne sont gagnées.
 
 
 
-CONSEILS POUR LE GM
+# CONSEILS POUR LE GM
+
 Ne laissez pas les PJ avoir beaucoup d'argent
 d'argent. L'argent qu'ils obtiennent doit provenir
 venir de leur commerce, et il devrait être
