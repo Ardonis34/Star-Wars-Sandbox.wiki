@@ -1,7 +1,5 @@
 Le système de l'Océan Indien possède deux lunes peuplées qui tournent autour de la même géante gazeuse, toutes deux dirigées par le même système.
-la même géante gazeuse, toutes deux dirigées par le même
-du système. Elles sont communément appelées les planètes
-Planètes Jumelles dans tout l'Amas. Fortement peuplées, les deux lunes
+Elles sont communément appelées les planètes Planètes Jumelles dans tout l'Amas. Fortement peuplées, les deux lunes
 lunes sont recouvertes d'une épaisse couche d'industrie. N'ayant jamais été
 jamais été terriblement high-tech, les planètes jumelles ont été
 de plus en plus à la traîne ces dernières années. L'industrie
@@ -16,7 +14,9 @@ système Shesharile ont ruiné l'environnement de leur monde.
 de leur monde, mais ils se sont tellement habitués à la
 à la saleté que personne ne la remarque plus.
 LE DÉCLIN DE
+
 SHESHARILE
+
 Lorsque les PJ visitent Shesharile pour la première fois,
 c'est une ville prospère
 commercial et
@@ -44,7 +44,9 @@ conventionnelles, et certainement pas dans l'industrie de l'amas de Minos).
 qu'une usine de munitions désaffectée sur Shesharile commence à
 production, mais dans les conditions actuelles, ce serait
 impossible dans les conditions actuelles.
+
 LA GRANDE DÉPRESSION
+
 Lorsque l'économie de cette planète stagne,
 elle glisse vers la pire dépression que l'Amas ait jamais
 jamais vue. Les PJ seront probablement pris par surprise par ce changement (à moins qu'ils ne se tiennent activement au courant de la situation économique).
@@ -66,7 +68,9 @@ Les prix doublent pratiquement tous les jours et les crédits Shesharile
 valent aujourd'hui environ un cinquantième de leur valeur nominale.
 De nombreux marchands insistent pour être payés en crédits impériaux
 impériaux ou en métaux précieux.
+
 LES GANGS
+
 Les rues de Shesharile 5 sont désormais régies par ses gangs,
 qui sont payés par les différents gouvernements de la ville pour maintenir
 l'ordre public et qui, dans de nombreux cas, contrôlent
@@ -74,7 +78,9 @@ contrôlent le gouvernement de la ville. La plus grande ville de
 Shesharile 6 est entièrement gouvernée par le chef de son
 crime organisé, Yerkys ne Dago (voir page 77), qui ne tolère aucune
 ne tolère aucune interférence de la part de qui que ce soit.
+
 CONTREBANDE D'ÉPICES
+
 Les différentes variétés de narco-épices constituent un problème majeur pour les planètes jumelles.
 variétés de narco-épices, très populaires sur Travnin ad Adarlon.
 Travnin et Adarlon, ainsi que sur Shesharile 5.
@@ -82,7 +88,9 @@ Bien qu'elles soient produites par la pègre, elles sont toujours
 exportation, et les joueurs sont amenés à rencontrer
 les personnages-joueurs sont amenés à rencontrer les spicerunners après avoir passé
 sur la planète.
-LE PORTAIL SPATIAL
+
+## LE PORTAIL SPATIAL
+
 Le spatioport dispose d'une zone douanière extrêmement stricte,
 et elle est entièrement gérée par des fonctionnaires locaux. Un commerçant
 doit soudoyer ces fonctionnaires pour être autorisé à passer rapidement.
@@ -105,7 +113,7 @@ leur guerre de territoire est l'ancienne piste de course de swoop de la ville.
 de la ville. Il est conseillé aux visiteurs
 d'éviter ces zones à tout prix)))
 
-IDÉE DE L'HISTOIRE
+## IDÉE DE L'HISTOIRE
 Après l'effondrement économique, un groupe de pauvres gens
 viennent demander aux PC d'être transportés dans le système de
 système de Mestra où ils espèrent devenir mineurs d'astéroïdes.
