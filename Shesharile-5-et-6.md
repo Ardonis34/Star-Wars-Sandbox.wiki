@@ -13,9 +13,8 @@ Dans leur quête effrénée de richesse, les habitants du système de
 système Shesharile ont ruiné l'environnement de leur monde.
 de leur monde, mais ils se sont tellement habitués à la
 à la saleté que personne ne la remarque plus.
-LE DÉCLIN DE
 
-SHESHARILE
+## LE DÉCLIN DE SHESHARILE
 
 Lorsque les PJ visitent Shesharile pour la première fois,
 c'est une ville prospère
@@ -45,7 +44,7 @@ qu'une usine de munitions désaffectée sur Shesharile commence à
 production, mais dans les conditions actuelles, ce serait
 impossible dans les conditions actuelles.
 
-LA GRANDE DÉPRESSION
+## LA GRANDE DÉPRESSION
 
 Lorsque l'économie de cette planète stagne,
 elle glisse vers la pire dépression que l'Amas ait jamais
@@ -69,24 +68,17 @@ valent aujourd'hui environ un cinquantième de leur valeur nominale.
 De nombreux marchands insistent pour être payés en crédits impériaux
 impériaux ou en métaux précieux.
 
-LES GANGS
+## LES GANGS
 
-Les rues de Shesharile 5 sont désormais régies par ses gangs,
-qui sont payés par les différents gouvernements de la ville pour maintenir
-l'ordre public et qui, dans de nombreux cas, contrôlent
-contrôlent le gouvernement de la ville. La plus grande ville de
-Shesharile 6 est entièrement gouvernée par le chef de son
-crime organisé, Yerkys ne Dago (voir page 77), qui ne tolère aucune
-ne tolère aucune interférence de la part de qui que ce soit.
+Les rues de Shesharile 5 sont désormais régies par ses gangs, qui sont payés par les différents gouvernements de la ville pour maintenir
+l'ordre public et qui, dans de nombreux cas, contrôlent contrôlent le gouvernement de la ville. La plus grande ville de
+Shesharile 6 est entièrement gouvernée par le chef de son crime organisé, Yerkys ne Dago (voir page 77), qui ne tolère aucune interférence de la part de qui que ce soit.
 
-CONTREBANDE D'ÉPICES
+## CONTREBANDE D'ÉPICES
 
-Les différentes variétés de narco-épices constituent un problème majeur pour les planètes jumelles.
-variétés de narco-épices, très populaires sur Travnin ad Adarlon.
-Travnin et Adarlon, ainsi que sur Shesharile 5.
-Bien qu'elles soient produites par la pègre, elles sont toujours
-exportation, et les joueurs sont amenés à rencontrer
-les personnages-joueurs sont amenés à rencontrer les spicerunners après avoir passé
+Les différentes variétés de narco-épices constituent un problème majeur pour les planètes jumelles, très populaires sur Travnin ad Adarlon, ainsi que sur Shesharile 5.
+Bien qu'elles soient produites par la pègre, elles sont toujours exportatées, et les joueurs sont amenés à rencontrer
+les personnages-joueurs sont amenés à rencontrer les spicerunners après avoir passé du temps
 sur la planète.
 
 ## LE PORTAIL SPATIAL
