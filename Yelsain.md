@@ -28,7 +28,8 @@ et les garaths, comme pratiquement
 tout le monde dans la galaxie le sait grâce aux
 holos qui ont été réalisés sur cette
 cette planète.
-LA POPULATION
+
+## LA POPULATION
 Selon les normes galactiques, Yelsain est très rurale et arriérée.
 rurale et arriérée - les colons (comme ils s'appellent eux-mêmes)
 labourent leurs champs à l'aide d'animaux tirant des charrues en bois et en métal.
@@ -44,7 +45,8 @@ parce qu'ils le veulent et non parce qu'ils le doivent.
 Les visiteurs apprennent rapidement à être polis sur Yelsain, car
 car presque tout le monde porte une arme et les duels sont fréquents.
 et les duels sont fréquents.
-LES HABITANTS DES ARBRES
+
+## LES HABITANTS DES ARBRES
 La plupart des gens vivent en hauteur, dans des maisons situées dans les
 arbres gigantesques, afin d'éviter les dangers de la vie au sol.
 La plupart des communautés sont construites
@@ -78,7 +80,7 @@ métal et le plastique sont évités comme la peste, sauf en cas d'absolue
 absolument nécessaires. Même les avions sont construits en bois autant que possible.
 bois autant que possible. La nature est vénérée sur
 Yelsain, et la technologie est méprisée.
-CRIMES ET CHÂTIMENTS
+## CRIMES ET CHÂTIMENTS
 Le gouvernement de Yelsain ne peut être considéré que comme une
 une démocratie anarchique, car sa constitution n'autorise
 pas d'impôts ni de fonctionnaires rémunérés. En fait, le gouvernement lui-même est interdit par la loi,
@@ -121,7 +123,7 @@ l'honneur sont d'une importance vitale pour un Yelsain. On peut toujours se fier
 et ils attendent la même chose des autres.
 des autres. Ils ne sont pas non plus stupides.
 de les tromper, le sang ne manquera pas de couler.
-LE MOOT
+## LE MOOT
 Une fois par an, pendant une semaine, un grand moot est organisé dans un immense champ à quelques centaines de kilomètres de chez nous.
 dans un immense champ à quelques centaines de kilomètres au nord de Tradetown.
 au nord de Tradetown. Les marchands de tout l'Amas sont invités à débarquer leurs navires.
@@ -134,7 +136,8 @@ et la recherche d'un conjoint. C'est l'occasion rêvée pour un libre-échangist
 s'il transporte la bonne cargaison, il peut faire fortune.
 fortune. (La bière tyrellienne s'est un peu tarie à la fin du dernier moot.
 dernier moot et se vendait à 200 crédits le baril).
-YELSAIN ET L'EMPIRE
+
+## YELSAIN ET L'EMPIRE
 Il y a quelques années encore, les jeunes hommes et femmes de
 Yelsain se portaient volontaires pour rejoindre la marine de la République.
 la marine de la République. C'était considéré comme un moyen de semer
@@ -164,7 +167,8 @@ Le droit à la liberté d'expression et à la libre circulation est au cœur des
 des colons, et ils se battront pour les protéger.
 pour les protéger. Ils sont réputés pour être de grands guerriers et
 seraient un excellent complément à la Rébellion.
-IDÉE D'HISTOIRE
+
+## IDÉE D'HISTOIRE
 Une espèce rare d'animal sauvage, que l'on croyait disparue, a été aperçue sur l'une des îles du sud.
 a été observé sur l'une des îles du sud. Un zoologiste
 zoologiste d'Adarlon vivant à Tradetown engage le navire et son
@@ -192,5 +196,3 @@ se seront fait des ennemis irréductibles, et il vaudra mieux qu'ils
 éviter Yelsain à l'avenir (ce qui pourrait s'avérer intéressant
 plus tard dans la campagne, lorsque Yelsain deviendra
 important pour la Rébellion).
-
-Traduit avec www.DeepL.com/Translator (version gratuite)
