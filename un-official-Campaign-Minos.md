@@ -105,12 +105,14 @@ Pirates. Le navire est soit attaqué, soit poursuivi par des
 pirates. Veillez à bien préparer la rencontre,
 en donnant aux PJ l'occasion d'utiliser leur intelligence pour éviter la
 l'affrontement.
-▪ Difficultés mécaniques. Si le navire a besoin d'une révision
+
+* Difficultés mécaniques. Si le navire a besoin d'une révision
 révision, ou si certains de ses composants ont été
 utilisés avant d'être installés, ou si le vaisseau est tout simplement
 simplement très vieux, il peut y avoir une sorte de
 panne mécanique.
-▪ Autres vaisseaux. Les scanners indiquent qu'il y a
+
+* Autres vaisseaux. Les scanners indiquent qu'il y a
 qu'il y a un autre vaisseau à proximité. Est-ce qu'il
 besoin d'aide, ou est-ce qu'il
 passe à toute vitesse ? Est-il à la dérive ou
@@ -138,11 +140,12 @@ Vaisseau impérial. Une frégate des douanes ou un navire de la
 apparaît. Elle peut seulement héler le navire et demander
 d'identification, ou décider de le fouiller à la recherche de produits de
 contrebande.
-▪ Signal de détresse. Les PJ reçoivent un signal de détresse
+*  Signal de détresse. Les PJ reçoivent un signal de détresse
 d'un autre navire. Il peut s'agir d'un piège, ou cela peut
 conduire à une opération commerciale très lucrative, ou à un gain important
 pour la Rébellion. Peut-être qu'un prisonnier important
 est retenu à bord par les troupes impériales.
+
 LES GRANDES LIGNES DE L'AVENTURE
 Les cinq ébauches d'aventures présentées ci-dessous ne sont pas
 pas des aventures complètes - ce ne sont que des
