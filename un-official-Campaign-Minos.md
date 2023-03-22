@@ -101,7 +101,8 @@ rien de très excitant ne devrait se produire, vous devriez
 quelque chose de spécial de temps en temps. Vous trouverez ci-dessous
 plusieurs idées d'événements susceptibles de se produire. N'hésitez pas à
 n'hésitez pas à en trouver d'autres par vous-même.
-Pirates. Le navire est soit attaqué, soit poursuivi par des
+
+* Pirates. Le navire est soit attaqué, soit poursuivi par des
 pirates. Veillez à bien préparer la rencontre,
 en donnant aux PJ l'occasion d'utiliser leur intelligence pour éviter la
 l'affrontement.
@@ -125,7 +126,7 @@ quelque chose de différent
 à propos de ce navire, même si
 même si ce n'est qu'un indice pour une
 aventure ultérieure.
-Cargaison endommagée.
+* Cargaison endommagée.
 Quelque chose arrive à la
 la cargaison ; peut-être qu'une partie
 une partie de la cargaison, ou quelques caisses
@@ -136,7 +137,8 @@ quelque chose d'intéressant sur la
 cargaison ; peut-être que quelqu'un
 les utilisait secrètement pour
 pour faire passer des marchandises illégales.
-Vaisseau impérial. Une frégate des douanes ou un navire de la
+
+* Vaisseau impérial. Une frégate des douanes ou un navire de la
 apparaît. Elle peut seulement héler le navire et demander
 d'identification, ou décider de le fouiller à la recherche de produits de
 contrebande.
