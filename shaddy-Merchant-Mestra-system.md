@@ -1,5 +1,5 @@
 map: smuggler asteroid base
-Shaddy Merchant:
+Shaddy Merchant: (ships parts, droids, droids parts)
 Mission:
 -
 -
